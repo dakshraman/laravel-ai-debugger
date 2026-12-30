@@ -5,6 +5,11 @@ All notable changes to `laravel-ai-debugger` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- **Laravel 13 / PHP 8.3+ only** – dropped Laravel 10/11/12 and PHP 8.1/8.2 support. Both Laravel versions are past security support and Composer now blocks their dependency trees over security advisories, which broke CI installs and would block users the same way.
+
 ## [1.0.1] - 2026-03-20
 
 ### Fixed
