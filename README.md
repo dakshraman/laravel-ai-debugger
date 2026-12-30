@@ -21,8 +21,8 @@ A local-first AI debugging assistant for Laravel using CLI tools like **Claude**
 
 ## Requirements
 
-- PHP 8.1+
-- Laravel 10, 11, or 12
+- PHP 8.3+
+- Laravel 13
 - One of the following CLI tools installed and in your `$PATH`:
   - [claude](https://github.com/anthropics/anthropic-tools) — Anthropic Claude CLI
   - [gemini](https://ai.google.dev/) — Google Gemini CLI
